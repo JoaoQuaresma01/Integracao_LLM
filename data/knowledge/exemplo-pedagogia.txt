@@ -1,0 +1,5 @@
+Trilhas de aprendizagem no Estudemy organizam conteúdo em módulos sequenciais.
+Cada módulo possui uma descrição clara do que o aluno aprenderá.
+Questões de múltipla escolha avaliam compreensão; use quatro alternativas e apenas uma correta.
+Níveis: iniciante (conceitos básicos), intermediário (aplicação), avançado (análise e síntese).
+Boas descrições mencionam resultado de aprendizagem e tempo estimado quando relevante.
